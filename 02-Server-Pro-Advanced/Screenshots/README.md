@@ -39,11 +39,7 @@ This page presents screenshots from my practical assignments in TestOut Hybrid S
 
 ![Group Policy Management 4](Group-Policy-Management-04.png)
 
-![Group Policy Management 5](Group-Policy-Management-05.png)
 
-![Group Policy Management 6](Group-Policy-Management-06.png)
-
-![Group Policy Management 7](Group-Policy-Management-07.png)
 
 ## 4. Password Management
 
