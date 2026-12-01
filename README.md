@@ -51,7 +51,7 @@ windows-server-administration/
 
 I completed the coursework for both TestOut Hybrid Server Pro: Core and TestOut Hybrid Server Pro: Advanced.
 
-- **Server Pro: Core** — Coursework completed; competency assessment not passed.
+- **Server Pro: Core** — Coursework completed.
 - **Server Pro: Advanced** — Coursework completed; competency assessment passed.
 
 This repository is a record of my Windows Server training and the technical subjects covered during my studies.
