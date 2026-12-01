@@ -44,7 +44,7 @@ windows-server-administration/
 ├── 02-Server-Pro-Advanced/
 │   └── README.md
 │
-└── Certificates/
+└── Certificate/
 ```
 
 ## Training and Assessment
