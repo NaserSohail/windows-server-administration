@@ -64,6 +64,12 @@ The course covered Windows Server 2022 administration, networking services, Acti
 - Storage Spaces
 - Hyper-V: Dynamic and Static VHDs and Checkpoints
 
+## Practical Lab Screenshots
+
+View the screenshots from my Windows Server 2022 practical exercises:
+
+[View All Server Core Screenshots](Screenshots/README.md)
+
 ## Training and Assessment
 
 **Course:** TestOut Hybrid Server Pro: Core
