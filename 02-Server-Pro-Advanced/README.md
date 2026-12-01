@@ -63,6 +63,12 @@ The course covered Windows security, identity management, high availability, bac
 - DHCP and DNS troubleshooting
 - Boot failure troubleshooting
 
+## Practical Assignment Screenshots
+
+View screenshots from my completed practical assignments:
+
+[View All Server Pro Advanced Screenshots](Screenshots/README.md)
+
 ## Training and Assessment
 
 **Course:** TestOut Hybrid Server Pro: Advanced
