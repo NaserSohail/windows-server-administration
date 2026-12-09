@@ -63,11 +63,29 @@ The course covered Windows security, identity management, high availability, bac
 - DHCP and DNS troubleshooting
 - Boot failure troubleshooting
 
-## Practical Assignment Screenshots
+## Assignment Highlights
 
-View screenshots from my completed practical assignments:
+### 1. Backup and Restore
+- Worked with Windows Server backup and system state recovery.
+- Practiced deleting and restoring an Active Directory user account.
+- Used Active Directory Recycle Bin and authoritative restore procedures.
 
-[View All Server Pro Advanced Screenshots](Screenshots/README.md)
+### 2. Service Accounts
+- Worked with managed service accounts.
+- Used PowerShell to verify a managed service account with `Get-ADServiceAccount`.
+
+### 3. Group Policy Management
+- Worked with user login verification and security event logs.
+- Reviewed file and folder access permissions.
+- Practiced Group Policy restrictions and application access controls.
+
+### 4. Password and Account Management
+- Used PowerShell scripts to check account lockout status.
+- Practiced locking and unlocking a domain user account.
+- Verified the account status after unlocking.
+
+[View Assignment Screenshots](Screenshots/README.md)
+
 
 ## Training and Assessment
 
